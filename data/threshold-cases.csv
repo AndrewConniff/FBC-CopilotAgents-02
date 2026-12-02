@@ -1,0 +1,11 @@
+CaseID,Metric,Previous,Current
+T1,Hours,100.00,110.00
+T2,Hours,100.00,90.00
+T3,Hours,100.00,110.25
+T4,Hours,100.00,89.75
+T5,Shifts,70,77
+T6,Shifts,70,63
+T7,Shifts,70,78
+T8,Shifts,70,62
+T9,Hours,0.00,24.50
+T10,Shifts,0,0

@@ -1,0 +1,15 @@
+Packet: kickoff  |  Kickoff batches and reference
+Range: Weeks of 22–28 November and 29 November–5 December 2026
+Columns (scheduling-previous.xlsx): ScheduleRecordID, OperatingWeekStart, OperatingWeekEnd, VenueID, VenueName, JobCode, JobDescription, ShiftID, ShiftStart, ShiftEnd, SegmentType, Quantity, ScheduledHours, SourceBatchID, SegmentStart, SegmentEnd
+Columns (scheduling-current.xlsx): ScheduleRecordID, OperatingWeekStart, OperatingWeekEnd, VenueID, VenueName, JobCode, JobDescription, ShiftID, ShiftStart, ShiftEnd, SegmentType, Quantity, ScheduledHours, SourceBatchID, SegmentStart, SegmentEnd
+Columns (venue-job-reference.xlsx): RefType, Code, Name, ReferenceVersion
+Rules: Regular segments only; Break segments add neither hours nor shifts
+Rules: Hours = ScheduledHours × Quantity; shifts = Quantity once per distinct Regular ShiftID
+Rules: Times are in America/New_York (offset −05:00); the operating week runs Sunday to Saturday
+Rules: Synthetic data: Southridge Video is fictitious
+Control totals (check in Excel before use - status bar Count and Sum):
+  scheduling-previous.xlsx: 500 rows, 16 columns, Sum of ScheduledHours 1750.75, Sum of Quantity 1394
+  scheduling-current.xlsx: 500 rows, 16 columns, Sum of ScheduledHours 1760.75, Sum of Quantity 1040
+  venue-job-reference.xlsx: 8 rows, 4 columns
+Store this packet only in your team's Lab files library (the single source of truth). If a total differs, re-copy the file; never edit values by hand.
+Released: kickoff.

@@ -1,0 +1,11 @@
+Packet: tests  |  Test files (illustrative)
+Range: Threshold boundaries and a deliberately broken batch
+Columns (threshold-cases.xlsx): CaseID, Metric, Previous, Current
+Columns (scheduling-broken-test.xlsx): ScheduleRecordID, OperatingWeekStart, OperatingWeekEnd, VenueID, VenueName, JobCode, JobDescription, ShiftID, ShiftStart, ShiftEnd, SegmentType, Quantity, ScheduledHours, SourceBatchID, SegmentStart, SegmentEnd
+Rules: threshold-cases: apply the comparison rules to each row; exactly ±10% does not flag; zero baseline is N/A
+Rules: scheduling-broken-test: must return VALIDATION: FAIL — never numbers
+Control totals (check in Excel before use - status bar Count and Sum):
+  threshold-cases.xlsx: 10 rows, 4 columns, Sum of Previous 680, Sum of Current 704.5
+  scheduling-broken-test.xlsx: 502 rows, 16 columns, Sum of ScheduledHours 1774, Sum of Quantity 1046
+Store this packet only in your team's Lab files library (the single source of truth). If a total differs, re-copy the file; never edit values by hand.
+Released: kickoff. Used in Challenge 1.
